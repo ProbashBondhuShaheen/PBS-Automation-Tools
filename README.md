@@ -1,2 +1,21 @@
 # PBS-Automation-Tools
-PBS automation tools — Probash Bondhu Shaheen: Probashi life and money guide in Bangla | UAE
+
+> AI automation, digital media & PBS — Probashi life and money guide in Bangla | UAE
+
+## About PBS
+
+Probash Bondhu Shaheen (PBS) shares practical guidance for Probashi (expatriate) life and money in Bangla, with a focus on the UAE, combining digital media and AI automation.
+
+## Purpose
+
+This repository holds PBS automation tools — scripts, utilities and workflows that support content production and digital media operations.
+
+## Links
+
+- GitHub: https://github.com/ProbashBondhuShaheen
+- YouTube: https://www.youtube.com/@ProbashBondhuShaheen
+- X: @ProbashBondhuSH
+
+---
+
+**Probash Bondhu Shaheen (PBS)** — Probashi life and money guide in Bangla | UAE
